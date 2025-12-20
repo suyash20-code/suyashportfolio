@@ -41,7 +41,8 @@ const Header = () => {
           "text-3xl sm:text-6xl lg:text-[66px] "
         )}
       >
-        Cross-platform app developer
+        Web and Mobile Application Developer
+        {/* Cross-platform app developer */}
         {/* app developer based in Pune. */}
         {/* Delivering scalable app solutions */}
       </motion.h1>
@@ -51,8 +52,10 @@ const Header = () => {
         transition={{ duration: 0.6, delay: 0.7 }}
         className={clsx(OvoFont.className, "max-w-2xl mx-auto ")}
       >
-        I’m a passionate app developer with 2 years of hands-on experience
-        building high-quality mobile and web applications.
+        {/* I’m a passionate app developer with 2 years of hands-on experience
+        building high-quality mobile and web applications. */}
+        I’m a passionate Web and Mobile Developer with 2+ years of hands-on
+        experience building high-quality, scalable web and mobile applications.
       </motion.p>
       <div className="flex flex-col sm:flex-row items-center gap-4 mt-4">
         {/* <motion.a

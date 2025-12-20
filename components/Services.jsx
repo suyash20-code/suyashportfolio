@@ -41,9 +41,9 @@ const Services = () => {
         whileInView={{ opacity: 1 }}
         transition={{ duration: 0.5, delay: 0.7 }}
       >
-        I am an app developer from Pune, with 2 years of experience in BlitzCode
-        Systems. I specialize in building user-friendly, high-performance mobile
-        apps that solve real-world problems.
+        I am Web and Mobile Developer from Pune, with 2 years of experience in
+        BlitzCode Systems. I specialize in building user-friendly,
+        high-performance web and mobile apps that solve real-world problems.
       </motion.p>
 
       <motion.div

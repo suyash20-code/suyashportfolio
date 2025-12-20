@@ -57,14 +57,12 @@ const About = () => {
           whileInView={{ opacity: 1 }}
           transition={{ duration: 0.6, delay: 0.8 }}
         >
-          <p className={clsx(OvoFont.className, "mb-10 max-w-2xl")}>
-            I'm a passionate app developer with 2 years of experience designing,
-            developing, and delivering mobile applications that are fast and
-            user-friendly. I specialize in building cross-platform apps using
-            modern frameworks like React Native, ensuring seamless performance
-            across both iOS and Android. Over the past 2 years, I’ve
-            collaborated with teams, constantly learned to stay up-to-date with
-            the latest in mobile technology.
+          <p className={clsx(OvoFont.className, "text-center mb-10 max-w-2xl")}>
+            I’m a passionate Web & Mobile Developer with 2 years of experience
+            creating fast, scalable, and user-friendly applications. I build
+            cross-platform mobile apps using React Native and dynamic web
+            applications with React.js, ensuring smooth performance across all
+            platforms.
           </p>
           <motion.ul
             className="grid grid-cols-1 sm:grid-cols-3 gap-6 max-w-2xl"
