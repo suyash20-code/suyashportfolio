@@ -58,7 +58,7 @@ const About = () => {
           transition={{ duration: 0.6, delay: 0.8 }}
         >
           <p className={clsx(OvoFont.className, "text-center mb-10 max-w-2xl")}>
-            I’m a passionate Web & Mobile Developer with 2 years of experience
+            I’m a passionate Full-Stack Developer with 2 years of experience
             creating fast, scalable, and user-friendly applications. I build
             cross-platform mobile apps using React Native and dynamic web
             applications with React.js, ensuring smooth performance across all

@@ -37,6 +37,7 @@ import right_arrow_bold from "./right-arrow-bold.png";
 import right_arrow_bold_dark from "./right-arrow-bold-dark.png";
 import suaysh_profile from "./suaysh-profile.png";
 import laptop from "./laptop.png";
+import expo from "./expo.png";
 import postman from "./postman.png";
 export const assets = {
   user_image,
@@ -79,6 +80,7 @@ export const assets = {
   right_arrow_bold_dark,
   suaysh_profile,
   laptop,
+  expo,
 };
 
 export const workData = [
@@ -167,6 +169,7 @@ export const infoList = [
 export const toolsData = [
   assets.vscode,
   assets.postman,
+  assets.expo,
   assets.mongodb,
   assets.figma,
   assets.git,
