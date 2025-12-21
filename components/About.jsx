@@ -12,7 +12,7 @@ const About = () => {
   return (
     <motion.div
       id="about"
-      className="w-full px-[12%] py-20 scroll-mt-20"
+      className="w-full px-[12%] py-0 scroll-mt-20"
       initial={{ opacity: 0 }}
       whileInView={{ opacity: 1 }}
       transition={{ duration: 1 }}
