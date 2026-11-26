@@ -12,7 +12,7 @@ const Ovo = OvoFont({
 });
 
 export const metadata = {
-  title: "Suyash - Portfolio",
+  title: "Suyash - Technical Lead",
   description:
     "Explore Suyash's portfolio showcasing expertise in web and app development, with a focus on innovative solutions and user-friendly designs.",
   icons: [{ rel: "icon", url: "/icon.png" }],

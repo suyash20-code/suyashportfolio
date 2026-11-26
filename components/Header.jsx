@@ -26,7 +26,7 @@ const Header = () => {
         transition={{ duration: 0.6, delay: 0.3 }}
         className={clsx(
           OvoFont.className,
-          "flex items-end gap-2 text-xl md:text-2xl mb-3"
+          "flex items-end gap-2 text-xl md:text-2xl mb-3",
         )}
       >
         Hi! I'm Suyash Padwal
@@ -38,7 +38,7 @@ const Header = () => {
         transition={{ duration: 0.8, delay: 0.5 }}
         className={clsx(
           OvoFont.className,
-          "text-3xl sm:text-6xl lg:text-[66px] "
+          "text-3xl sm:text-6xl lg:text-[66px] ",
         )}
       >
         Full-Stack Developer
@@ -75,7 +75,7 @@ const Header = () => {
           initial={{ y: 30, opacity: 0 }}
           whileInView={{ y: 0, opacity: 1 }}
           transition={{ duration: 0.6, delay: 1 }}
-          href="/SUYASHPADWALRESUME.pdf"
+          href="/Suyash_Padwal_Resume.pdf"
           download
           className="px-10 py-3 border border-gray-500 rounded-full flex items-center gap-2"
         >
