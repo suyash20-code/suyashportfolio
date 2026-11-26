@@ -65,6 +65,11 @@ const Navbar = () => {
             </a>
           </li>
           <li>
+            <a href="#experience" className={OvoFont.className}>
+              Work Experience
+            </a>
+          </li>
+          <li>
             <a href="#services" className={OvoFont.className}>
               Services
             </a>
@@ -92,7 +97,7 @@ const Navbar = () => {
             href="#contact"
             className={clsx(
               OvoFont.className,
-              "hidden lg:flex items-center gap-3 px-10 py-2.5 border border-gray-500 rounded-full ml-0 font-Ovo"
+              "hidden lg:flex items-center gap-3 px-10 py-2.5 border border-gray-500 rounded-full ml-0 font-Ovo",
             )}
           >
             Contact
