@@ -39,6 +39,7 @@ import suaysh_profile from "./suaysh-profile.png";
 import laptop from "./laptop.png";
 import expo from "./expo.png";
 import postman from "./postman.png";
+import docker from "./docker.png";
 export const assets = {
   user_image,
   code_icon,
@@ -81,6 +82,7 @@ export const assets = {
   suaysh_profile,
   laptop,
   expo,
+  docker,
 };
 
 export const workData = [
@@ -144,13 +146,20 @@ export const infoList = [
     icon: assets.code_icon,
     iconDark: assets.code_icon_dark,
     title: "Frontend",
-    description: "React Native, React.js, Next.js, JavaScript, TailwindCSS",
+    description:
+      "React.js, Next.js, React Native, Expo, JavaScript, TypeScript, HTML, CSS, Tailwind CSS",
   },
   {
     icon: assets.code_icon,
     iconDark: assets.code_icon,
     title: "Backend",
-    description: "Node.js, Express",
+    description: "Node.js, Express.js",
+  },
+  {
+    icon: assets.code_icon,
+    iconDark: assets.code_icon,
+    title: "Database",
+    description: "MongoDB, PostgreSQL, MySQL",
   },
   // {
   //   icon: assets.laptop,
@@ -173,4 +182,5 @@ export const toolsData = [
   assets.mongodb,
   assets.figma,
   assets.git,
+  assets.docker,
 ];
