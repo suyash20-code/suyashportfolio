@@ -30,12 +30,12 @@ const Work = () => {
         whileInView={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.5, delay: 0.5 }}
       >
-        My latest work
+        My work
       </motion.h2>
       <motion.p
         className={clsx(
           OvoFont.className,
-          "text-center max-w-2xl mx-auto mt-5 mb-12 "
+          "text-center max-w-2xl mx-auto mt-5 mb-12 ",
         )}
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}

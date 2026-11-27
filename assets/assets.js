@@ -92,12 +92,12 @@ export const workData = [
     bgImage: "/deliveroclone.png",
     link: "https://github.com/suyash20-code/Delivery",
   },
-  {
-    title: "Airbnb clone",
-    description: "Web Design",
-    bgImage: "/work-3.png",
-    link: "https://airbnb-two-eta.vercel.app/",
-  },
+  // {
+  //   title: "Airbnb clone",
+  //   description: "Web Design",
+  //   bgImage: "/work-3.png",
+  //   link: "https://airbnb-two-eta.vercel.app/",
+  // },
   {
     title: "Ecommerce site",
     description: "Web Design",
