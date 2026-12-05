@@ -73,7 +73,7 @@ const About = () => {
           <p
             className={clsx(
               OvoFont.className,
-              "text-center mb-8 sm:mb-10 max-w-2xl mx-auto px-2 sm:px-0 text-sm sm:text-base leading-7",
+              "text-center mb-8 sm:mb-10 max-w-2xl  px-2 sm:px-0 text-sm sm:text-base leading-7",
             )}
           >
             I’m someone who enjoys taking ideas from rough sketches to finished
@@ -87,7 +87,7 @@ const About = () => {
 
           {/* Information Cards */}
           <motion.ul
-            className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-5 lg:gap-x-8 max-w-3xl mx-auto"
+            className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-5 lg:gap-x-8 max-w-3xl"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
