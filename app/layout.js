@@ -1,6 +1,6 @@
 import { Outfit as OutfitFont, Ovo as OvoFont } from "next/font/google";
 import "./globals.css";
-
+import ScrollToTop from "@/components/ScrollToTop";
 const Outfit = OutfitFont({
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
@@ -25,6 +25,7 @@ export default function RootLayout({ children }) {
         className={`${Outfit.className} ${Ovo.className} antialiased leading-8 overflow-x-hidden`}
       >
         {children}
+        <ScrollToTop />
       </body>
     </html>
   );

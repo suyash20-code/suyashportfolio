@@ -35,7 +35,7 @@ const Services = () => {
       <motion.p
         className={clsx(
           OvoFont.className,
-          "text-center max-w-2xl mx-auto mt-5 mb-12 "
+          "text-center max-w-2xl mx-auto mt-5 mb-12 ",
         )}
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}
@@ -46,8 +46,17 @@ const Services = () => {
         and mobile applications.
       </motion.p>
 
+      {/* Services Cards */}
       <motion.div
-        className="grid grid-cols-[repeat(auto-fit,minmax(200px,1fr))] gap-6 my-10"
+        className="
+  flex gap-4 overflow-x-auto snap-x snap-mandatory
+  pb-4 my-10
+  -mx-5 px-5
+  sm:mx-0 sm:px-0
+  sm:grid sm:grid-cols-2
+  lg:grid-cols-4
+  sm:overflow-visible
+"
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}
         transition={{ duration: 0.6, delay: 0.9 }}
@@ -55,14 +64,26 @@ const Services = () => {
         {serviceData.map(({ icon, title, description, link }, index) => (
           <motion.div
             key={index}
-            className="border border-gray-400 rounded-lg px-6 py-12  cursor-pointer hover:bg-[#fcf4ff] hover:-translate-y-1 duration-500 hover:shadow-md shadow-black"
-            whileHover={{ scale: 1.05 }}
+            className="
+        border border-gray-400 rounded-lg
+        px-6 py-8 sm:py-10
+        cursor-pointer
+        hover:bg-[#fcf4ff]
+        hover:-translate-y-1
+        duration-500
+        hover:shadow-md shadow-black
+        min-w-[85%] sm:min-w-0
+        snap-center
+      "
+            whileHover={{ scale: 1.02 }}
           >
-            <Image src={icon} alt="" className="w-10"></Image>
+            <Image src={icon} alt={title} className="w-10" />
+
             <h3 className="text-lg my-4 text-gray-700">{title}</h3>
+
             <p className="text-gray-600 text-sm leading-5">{description}</p>
 
-            <a href={link} className="flex itmes-center gap-2 text-sm mt-5">
+            <a href={link} className="flex items-center gap-2 text-sm mt-5">
               Read more
             </a>
           </motion.div>
