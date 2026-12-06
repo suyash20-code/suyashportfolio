@@ -87,6 +87,18 @@ export const assets = {
 
 export const workData = [
   {
+    title: "Real Estate Website",
+    description: "Website & Admin Dashboard",
+    bgImage: "/realestate.png",
+    link: "https://real-estate-kohl-mu.vercel.app/",
+  },
+  {
+    title: "World Food Moscow Expo 2025",
+    description: "Website Development",
+    bgImage: "/world-food-moscow.png",
+    link: "https://wfm25.shoonya.co/",
+  },
+  {
     title: "Deliveroo clone",
     description: "Mobile App",
     bgImage: "/deliveroclone.png",
@@ -104,6 +116,7 @@ export const workData = [
     bgImage: "/work-3.png",
     link: "https://github.com/suyash20-code/EcommerceNextjs",
   },
+
   {
     title: "UI/UX designing",
     description: "UI/UX Design",
