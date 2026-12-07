@@ -112,7 +112,7 @@ export const workData = [
   // },
   {
     title: "Ecommerce site",
-    description: "Web Design",
+    description: "Website Development",
     bgImage: "/work-3.png",
     link: "https://github.com/suyash20-code/EcommerceNextjs",
   },
@@ -146,12 +146,12 @@ export const serviceData = [
       "UI/UX design focuses on creating a seamless user experience...",
     link: "",
   },
-  {
-    icon: assets.graphics_icon,
-    title: "Graphics design",
-    description: "Creative design solutions to enhance visual communication...",
-    link: "",
-  },
+  // {
+  //   icon: assets.graphics_icon,
+  //   title: "Graphics design",
+  //   description: "Creative design solutions to enhance visual communication...",
+  //   link: "",
+  // },
 ];
 
 export const infoList = [
