@@ -145,6 +145,15 @@ const Navbar = () => {
           </li>
           <li>
             <a
+              href="#experience"
+              className={OvoFont.className}
+              onClick={closeSideMenu}
+            >
+              Work Experience
+            </a>
+          </li>
+          <li>
+            <a
               href="#services"
               className={OvoFont.className}
               onClick={closeSideMenu}
